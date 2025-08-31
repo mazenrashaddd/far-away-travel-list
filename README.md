@@ -1,12 +1,26 @@
-# React + Vite
+# 🧳 React Packing List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive React packing list app that helps travelers stay organized by adding items with quantities, marking them as packed or unpacked, sorting the list by input order, description, or packed status, and clearing the list when done. The app also provides real-time stats to track packing progress, uses UUIDs for unique item management, and features a clean, responsive interface built with React hooks and CSS.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- Add items with quantity
+- Mark items as **packed/unpacked**
+- Sort items by **input order**, **description**, or **packed status**
+- Clear the entire list when finished
+- Track progress with **real-time stats**
+- Unique IDs with **UUIDv4**
+- Built with **React + Vite**, **Hooks**, and **CSS**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📦 Tech Stack
+
+- **React** (Hooks)
+- **Vite** (Fast Refresh, HMR)
+- **UUID** for unique IDs
+- **CSS** for styling
+
+---
